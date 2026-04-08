@@ -54,11 +54,12 @@ export class FinanzasApp extends LitElement {
 
     /* period selector in sidebar */
     .period-box {
+      margin-top: 2rem;
       margin: 0 1rem 1rem;
       background: var(--bg);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 1rem;
+      padding: 1.2rem;
     }
     .period-label { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
     .period-selects { display: flex; flex-direction: column; gap: 6px; }
@@ -120,7 +121,7 @@ export class FinanzasApp extends LitElement {
       <div class="layout">
         <aside>
           <div class="logo">
-            Fin<span style="color:var(--text)">anzas</span>
+            Finanzas
             <span>Dashboard personal</span>
           </div>
           <nav>
